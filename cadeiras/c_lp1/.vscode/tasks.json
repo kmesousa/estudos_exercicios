@@ -5,7 +5,7 @@
         {
             "label": "Compilar C",
             "type": "shell",
-            "command": "if not exist \"${workspaceFolder}\\dump\\${relativeFileDirname}\" mkdir \"${workspaceFolder}\\dump\\${relativeFileDirname}\" && C:/msys64/ucrt64/bin/gcc.exe -fdiagnostics-color=always -g \"${file}\" -o \"${workspaceFolder}\\dump\\${relativeFileDirname}\\${fileBasenameNoExtension}.exe\"",
+            "command": "if not exist \"${workspaceFolder}\\compile\\${relativeFileDirname}\" mkdir \"${workspaceFolder}\\compile\\${relativeFileDirname}\" && C:/msys64/ucrt64/bin/gcc.exe -fdiagnostics-color=always -g \"${file}\" -o \"${workspaceFolder}\\compile\\${relativeFileDirname}\\${fileBasenameNoExtension}.exe\"",
             "options": {
                 "cwd": "${workspaceFolder}",
                 "shell": {
@@ -29,7 +29,7 @@
                 "-g",
                 "${file}",
                 "-o",
-                "${fileDirname}\\${fileBasenameNoExtension}.exe"
+                "${fileDirname}\\compile\\${fileBasenameNoExtension}.exe"
             ],
             "options": {
                 "cwd": "${fileDirname}",
@@ -55,7 +55,7 @@
                 "-g",
                 "${file}",
                 "-o",
-                "${fileDirname}\\${fileBasenameNoExtension}.exe"
+                "${fileDirname}\\compile\\${fileBasenameNoExtension}.exe"
             ],
             "options": {
                 "cwd": "C:/msys64/ucrt64/bin"

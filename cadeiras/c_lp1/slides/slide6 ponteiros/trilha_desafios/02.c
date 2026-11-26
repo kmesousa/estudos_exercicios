@@ -45,7 +45,7 @@ void copia_string(char *dest, char *src) { //meta: fazer com malloc dps
     *dest = '\0';
 }
 
-int main_2() {
+int main() {
 
     printf("======== ENTENDO PONTEIRO ==========\n");
 

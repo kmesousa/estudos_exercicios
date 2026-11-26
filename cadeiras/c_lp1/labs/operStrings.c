@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-char* ler_string_dinamica() {
+char* ler_string_dinamica() { //NAO ENTENDO ESSA FUNÇÃO NAO AII
     size_t capacidade = 16; // Começa com um bloco pequeno
     size_t tamanho = 0;
     char *buffer = malloc(capacidade * sizeof(char));
